@@ -1,3 +1,8 @@
-Welcome to the Yet wiki!
+# Welcome to the Yet wiki!
 
-``` print(3 + 5) ```
+Yet is a functional language, virtual environment, and virtual machine language that has a notation similar to mathematical expressions.
+In Yet, functions can be defined almost in the same way as formulas, and are highly compatible.
+In addition, the Yet language is converted to the Yet virtual machine language by the compiler, and the Yet virtual machine language can be executed on the Yet virtual environment.
+Furthermore, by adding the ` -L ` option to the compiler, you can transpile to Lisp language.
+Yet is aimed at beginners in programming to learn a functional language and a low-level language at the same time.
+
