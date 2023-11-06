@@ -7,6 +7,9 @@ Furthermore, by adding the ` -L ` option to the compiler, you can transpile to L
 Yet is aimed at beginners in programming to learn a functional language and a low-level language at the same time.
 
 ## Index
-
-
-
+ * How to run Yet
+ * Simple calculations
+ * Function
+ * Input/Output
+ * Conditional branching and repetition
+ * Macros, includes, and operator definitions
