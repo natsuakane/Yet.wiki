@@ -13,3 +13,15 @@ Yet is aimed at beginners in programming to learn a functional language and a lo
  * Input/Output
  * Conditional branching and repetition
  * Macros, includes, and operator definitions
+
+## How to run Yet
+
+The Yet is a compiled language, so it must first be compiled into a virtual machine language and then run in a virtual environment.
+Compilation can be done in the terminal.
+The compilation command is as follows.
+
+```yetc -o VIRTUALMACHINELANGUAGEFILENAME.ye PROGRAMFILENAME.yet```
+
+If you want to output the assembly
+
+```yetc -p -o VIRTUALMACHINELANGUAGEFILENAME.ye PROGRAMFILENAME.yet```
