@@ -25,3 +25,7 @@ The compilation command is as follows.
 If you want to output the assembly
 
 ```yetc -p -o VIRTUALMACHINELANGUAGEFILENAME.ye PROGRAMFILENAME.yet```
+
+The virtual machine language file can be executed with the following command.
+
+```yet VIRTUALMACHINELANGUAGEFILENAME.ye```
