@@ -29,3 +29,37 @@ If you want to output the assembly
 The virtual machine language file can be executed with the following command.
 
 ```yet VIRTUALMACHINELANGUAGEFILENAME.ye```
+
+## Simple calculations
+
+Yet is written in infix notation.
+Operators, calculations, and the order of operations are as shown in the table below.
+
+| Operators | Calculations | Order of operations | which calculate from the left or from the right? |
+| :--: | :--: | :--: | :--: |
+| = | Assignment | 1 | right |
+| ? ... : | ternary operator | 2 | left |
+| == | equal | 3 | left |
+| != | equal | 3 | left |
+| < | more | 3 | left |
+| > | less | 3 | left |
+| <= | more or equal | 3 | left |
+| >= | less or equal | 3 | left |
+| + | addition | 4 | left |
+| - | subtraction | 4 | left |
+| * | multiplication | 5 | left |
+| / | division | 5 | left
+| % | remainder | 5 | left
+| ^ | exponentiation | 6 | right |
+| @ | array reference | 7 | left |
+| $ | Assignment to array | 7 | left |
+
+Comments are enclosed in '.
+
+Example:
+
+```
+3 + 5; '-> 8'
+a = 3 + 3 == 6 ? 1 : 0; '-> a = 1'
+a2 = (a + 1) ^ 2 ^ 3; '-> a2 = 64'
+```
