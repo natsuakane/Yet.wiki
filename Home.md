@@ -124,3 +124,38 @@ $ yet VIRTUALMACHINELANGUAGEFILENAME.ye
 ```
 
 ## Conditional branching and repetition
+Conditional branching is performed using conditional operators or if functions.
+
+The format of the ternary operator is as follows.
+
+```CONDITIONALEXPRESSION ? THENEXPRESSION : FALSEEXPRESSION```
+
+The if function can be called as follows.
+
+```if(CONDITIONALEXPRESSION, THENBLOCK, FALSEBLOCK)```
+
+Iteration is done by recursion.
+
+Example:
+
+Program
+```
+f(x) = {
+  if(x == 0, {return(0);}, {write(x); f(x - 1);});
+};
+f(10);
+```
+Execution result
+```
+$ yet VIRTUALMACHINELANGUAGEFILENAME.ye
+> 10
+> 9
+> 8
+> 7
+> 6
+> 5
+> 4
+> 3
+> 2
+> 1
+```
