@@ -38,7 +38,7 @@ Operators, calculations, and the order of operations are as shown in the table b
 | Operators | Calculations | Order of operations | which calculate from the left or from the right? |
 | :--: | :--: | :--: | :--: |
 | = | Assignment | 1 | right |
-| ? ... : | ternary operator | 2 | left |
+| ? ... : | conditional operator | 2 | left |
 | == | equal | 3 | left |
 | != | equal | 3 | left |
 | < | more | 3 | left |
@@ -63,3 +63,64 @@ Example:
 a = 3 + 3 == 6 ? 1 : 0; '-> a = 1'
 a2 = (a + 1) ^ 2 ^ 3; '-> a2 = 64'
 ```
+
+## Function
+Define the function as below.
+
+```FUNCNAME(ARG1, ARG2, ...) = EXPRESSION;```
+
+or 
+
+```
+FUNCNAME(ARG1, ARG2, ...) = {
+  EXPRESSION1;
+  EXPRESSION2;
+  ...
+};
+```
+In this case, the value is returned by the return function, and local variables are defined by passing all local variable names using the declare function in the first expression.
+
+
+Call the function as below
+
+```FUNCNAME(ARG1, ARG2, ...)```
+
+Example:
+```
+f(x) = 3 * x;
+f(5); '-> 15'
+g(x, y) = {
+  declare(a);
+  a = x + y;
+  return(a);
+};
+g(10, 15); '-> 25'
+```
+
+## Input/Output
+
+Use the write function to write to the console, and the read function to read.
+The write function passes the expression to be written as an argument.
+The read function returns the read value as a return value.
+
+Example:
+
+Program
+```
+write(3 + 5);
+a = read();
+write(a + 1);
+write(read() * read());
+```
+Execution result
+```
+$ yet VIRTUALMACHINELANGUAGEFILENAME.ye
+> 8
+< 5
+> 6
+< 4
+< 6
+> 24
+```
+
+## Conditional branching and repetition
